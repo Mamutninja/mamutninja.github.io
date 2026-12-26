@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Depression information</title>
+  <link rel="icon" type="image/x-icon" href="images/star.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+      --border-subtle: #d8dee4;
+      --row-alt: #f6f8fa;
+      --quote-border: #d0d7de;
+      --code-bg: rgba(175, 184, 193, 0.2);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #848d97;
+        --border: #30363d;
+        --border-subtle: #21262d;
+        --row-alt: #161b22;
+        --quote-border: #30363d;
+        --code-bg: rgba(110, 118, 129, 0.4);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    h1, h2 {
+      margin-top: 24px;
+      margin-bottom: 16px;
+      font-weight: 600;
+      line-height: 1.25;
+      padding-bottom: 0.3em;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 2em;
+    }
+
+    h2 {
+      font-size: 1.5em;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    blockquote {
+      margin: 0 0 16px 0;
+      padding: 0 1em;
+      color: var(--muted);
+      border-left: 0.25em solid var(--quote-border);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-bottom: 24px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-spacing: 0;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    th, td {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      font-weight: 600;
+      background-color: var(--row-alt);
+    }
+
+    tbody tr:nth-child(2n) {
+      background-color: var(--row-alt);
+    }
+
+    ol {
+      padding-left: 2em;
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    hr {
+      height: 0.25em;
+      padding: 0;
+      margin: 24px 0;
+      background-color: var(--border-subtle);
+      border: 0;
+    }
+
+    code {
+      padding: 0.2em 0.4em;
+      font-size: 85%;
+      background-color: var(--code-bg);
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    </style>
+</head>
+<body>
+<main>
+    <h1>Effectiveness of depression treatments</h1>
+
+    <p>
+      To read the numbers below: <strong>Hedges' <em>g</em></strong> or <strong>Cohen's <em>d</em></strong>
+      (standardized effect sizes) measure how much an intervention beats a control group—roughly
+      <strong>0.2 = small, 0.5 = medium, 0.8+ = large</strong>.
+      <strong>NNT (Number Needed to Treat)</strong> is how many people need to do the treatment for 1 extra
+      person to meaningfully benefit compared to the control (lower is better).
+    </p>
+
+    <blockquote>
+      <p>
+        <strong>Important catch when comparing rows:</strong> Interventions tested against a
+        <em>waitlist/inactive control</em> naturally show bigger numbers than those tested against an
+        <em>active control</em> (like a placebo pill or usual care), so always check the "Compared Against" column.
+      </p>
+    </blockquote>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Intervention</th>
+            <th>Professional Help?</th>
+            <th>Compared Against</th>
+            <th>Measured Effectiveness</th>
+            <th>Biggest Catch / Evidence Quality</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Walking or Jogging</strong></td>
+            <td>None</td>
+            <td>Active controls (usual care/placebo)</td>
+            <td><strong><em>g</em> = 0.62</strong> (moderate-to-large)</td>
+            <td>Confidence rated <em>low</em> due to blinding limits; more intense = stronger effect</td>
+          </tr>
+          <tr>
+            <td><strong>Yoga / Strength Training</strong></td>
+            <td>None</td>
+            <td>Active controls</td>
+            <td><strong>Yoga: <em>g</em> = 0.55</strong> / <strong>Strength: <em>g</em> = 0.49</strong></td>
+            <td>Best-tolerated exercise types; confidence rated <em>very low</em></td>
+          </tr>
+          <tr>
+            <td><strong>Behavioral Activation (Activity Scheduling)</strong></td>
+            <td>Low / Self-adaptable</td>
+            <td>Inactive vs. active controls</td>
+            <td><strong><em>g</em> = 0.83–0.87</strong> vs. inactive; <strong><em>g</em> = 0.15</strong> (n.s.) vs. active</td>
+            <td>Matches full CBT (0.02 difference); most trials used light coaching; publication bias noted</td>
+          </tr>
+          <tr>
+            <td><strong>Unguided Internet CBT (iCBT)</strong></td>
+            <td>None</td>
+            <td>Controls &amp; guided iCBT</td>
+            <td><strong><em>g</em> = 0.27</strong> overall; <strong>matches guided iCBT in mild depression</strong></td>
+            <td>Self-discipline is the bottleneck; works best specifically in mild/subthreshold cases</td>
+          </tr>
+          <tr>
+            <td><strong>CBT Smartphone Apps</strong></td>
+            <td>None</td>
+            <td>Waitlist / inactive controls</td>
+            <td><strong><em>g</em> = 0.28</strong> overall; <strong><em>g</em> = 0.38</strong> for depression-specific apps</td>
+            <td><strong>24%–30% dropout</strong> in trials (higher in real life); didn't beat active therapy</td>
+          </tr>
+          <tr>
+            <td><strong>Bibliotherapy (<em>Feeling Good</em>, CBT books)</strong></td>
+            <td>None</td>
+            <td>Delayed treatment / waitlist</td>
+            <td><strong>SMD 1.36</strong> across 6 trials of <em>Feeling Good</em></td>
+            <td>Small, older trials (max 40/arm) mostly from one research group; most popular books are untested</td>
+          </tr>
+          <tr>
+            <td><strong>Bright Light Therapy (Non-seasonal)</strong></td>
+            <td>None (10,000-lux lamp)</td>
+            <td>Dim red light / meds alone</td>
+            <td><strong>Remission: 40.7% vs. 23.5%</strong> (OR 2.42); <strong>Response: 60.4% vs. 38.6%</strong></td>
+            <td>Mostly tested as an <em>add-on</em> to meds; faster early response (under 4 weeks)</td>
+          </tr>
+          <tr>
+            <td><strong>CBT for Insomnia (CBT-I)</strong></td>
+            <td>Self-guided or guided</td>
+            <td>Control conditions</td>
+            <td><strong>Depression response: 32% vs. 17%</strong> (OR 2.28)</td>
+            <td>Specifically for people with comorbid insomnia; higher dropout (OR 1.69)</td>
+          </tr>
+          <tr>
+            <td><strong>Dietary Improvement (Mediterranean-style)</strong></td>
+            <td>None / Low</td>
+            <td>Inactive &amp; active controls</td>
+            <td><strong><em>g</em> = 0.28</strong> overall (<strong>0.32</strong> in high-quality trials; <strong>0.17</strong> vs. active)</td>
+            <td>Modest standalone effect; stronger benefits observed in female samples</td>
+          </tr>
+          <tr>
+            <td><strong>St. John's Wort (<em>Hypericum</em>)</strong></td>
+            <td>None (OTC herb)</td>
+            <td>SSRIs (head-to-head)</td>
+            <td><strong>Equal to SSRIs</strong> (Response RR 1.02; Remission RR 1.07)</td>
+            <td>Fewer side effects than SSRIs (RR 0.77), <strong>but</strong> acts like a drug with serious drug interactions</td>
+          </tr>
+          <tr>
+            <td><strong>Omega-3 (EPA-heavy, 1 g/day or less)</strong></td>
+            <td>None (OTC)</td>
+            <td>Pill placebo</td>
+            <td><strong>SMD 0.28</strong> overall; <strong>SMD 0.50</strong> for 60%+ EPA formulas</td>
+            <td>DHA-heavy fish oil failed; EPA ratio and dose (1 g/day or less) mattered</td>
+          </tr>
+          <tr>
+            <td><strong>Saffron Extract (<em>Crocus sativus</em>)</strong></td>
+            <td>None (OTC)</td>
+            <td>Pill placebo &amp; SSRIs</td>
+            <td><strong><em>g</em> = 0.89–0.99</strong> vs. placebo; non-inferior to SSRIs</td>
+            <td><strong>High publication bias</strong> &amp; low regional diversity—treat large effect size with caution</td>
+          </tr>
+          <tr>
+            <td><strong>In-Person Psychotherapy (CBT, BA, IPT)</strong></td>
+            <td><strong>Yes (Therapist)</strong></td>
+            <td>Usual care / waitlist</td>
+            <td><strong>41% response</strong> (vs. 16%–17%); <strong>~33% remission</strong>; <strong>NNT 3.9–5.3</strong></td>
+            <td>Matches meds short-term &amp; beats meds long-term, yet over half still don't fully respond in ~2 months</td>
+          </tr>
+          <tr>
+            <td><strong>Antidepressants (SSRIs) — Mild Cases</strong></td>
+            <td><strong>Yes (Doctor)</strong></td>
+            <td>Pill placebo</td>
+            <td><strong>Mild-to-moderate: <em>d</em> = 0.11</strong>; overall trial average <strong><em>d</em> ≈ 0.24</strong> (~15% get large drug-specific gain; NNT 6.7)</td>
+            <td>Huge gap by severity: minimal edge over placebo in mild cases, strong edge (<em>d</em> = 0.53, NNT 4) in <em>very severe</em> cases</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Citations</h2>
+
+    <ol>
+      <li><strong>NICE Guideline NG222 (2022):</strong> <em>Depression in adults: treatment and management</em> — National Institute for Health and Care Excellence.</li>
+      <li><strong>Noetel et al. (2024):</strong> <em>Effect of exercise for depression: systematic review and network meta-analysis of randomised controlled trials</em> — <strong>BMJ</strong> (218 RCTs).</li>
+      <li><strong>Karyotaki et al. (2021):</strong> <em>Internet-Based Cognitive Behavioral Therapy for Depression: A Systematic Review and Individual Patient Data Network Meta-analysis</em> — <strong>JAMA Psychiatry</strong> (guided vs. unguided by severity).</li>
+      <li><strong>Linardon et al. (2024):</strong> <em>Current evidence on the efficacy of mental health smartphone apps for symptoms of depression and anxiety: A meta-analysis of 176 randomized controlled trials</em> — <strong>World Psychiatry</strong>.</li>
+      <li><strong>Menegaz de Paula Almeida et al. (2025):</strong> <em>Bright Light Therapy for Nonseasonal Depressive Disorders: A Systematic Review and Meta-Analysis</em> — <strong>JAMA Psychiatry</strong>.</li>
+      <li><strong>CBT-I Meta-Analysis (2024):</strong> <em>Cognitive behavioral therapy for insomnia to treat major depressive disorder with comorbid insomnia: A systematic review and meta-analysis</em> — <strong>Journal of Affective Disorders</strong>.</li>
+      <li><strong>Firth et al. (2019):</strong> <em>The Effects of Dietary Improvement on Symptoms of Depression and Anxiety: A Meta-Analysis of Randomized Controlled Trials</em> — <strong>Psychosomatic Medicine</strong>.</li>
+      <li><strong>Cuijpers et al. (2007) &amp; Stein et al. (2021):</strong> Meta-analyses on <em>Behavioral Activation</em> — <strong>Clinical Psychology Review</strong> &amp; <strong>Psychological Medicine</strong>.</li>
+      <li><strong>Anderson et al. (2005) &amp; Cuijpers (1997):</strong> Meta-analyses on <em>Bibliotherapy / Self-Help Books for Depression</em> — <strong>British Journal of General Practice / PMC</strong>.</li>
+      <li><strong>Cui et al. (2016):</strong> <em>A meta-analysis on the efficacy and safety of St John's wort extract in depression therapy in comparison with selective serotonin reuptake inhibitors</em> — <strong>Neuropsychiatric Disease and Treatment (PMC)</strong>.</li>
+      <li><strong>Liao et al. (2019):</strong> <em>Efficacy of omega-3 PUFAs in depression: A meta-analysis</em> — <strong>Translational Psychiatry</strong>.</li>
+      <li><strong>Marx et al. (2019):</strong> <em>Effect of saffron supplementation on symptoms of depression and anxiety: a systematic review and meta-analysis</em> — <strong>Nutrition Reviews</strong>.</li>
+      <li><strong>Cuijpers et al. (2021):</strong> <em>The effects of psychotherapies for depression on response, remission, reliable change, and deterioration</em> — <strong>Acta Psychiatrica Scandinavica</strong>.</li>
+      <li><strong>Fournier et al. (2010) &amp; Stone et al. (2022):</strong> <em>Antidepressant Drug Effects and Depression Severity</em> (<strong>JAMA</strong>) &amp; <em>Response to acute monotherapy for major depressive disorder</em> (<strong>BMJ</strong>).</li>
+      <li><strong>Whiteford et al. (2013) &amp; Hardeveld et al. (2013):</strong> <em>Estimating remission from untreated major depression</em> &amp; <em>Recurrence of MDD in the general population (NEMESIS)</em> — <strong>Psychological Medicine</strong>.</li>
+    </ol>
+  </main>
+  
+</body>
+</html>
+
